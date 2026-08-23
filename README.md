@@ -556,3 +556,28 @@ This project includes code adapted from:
 
 ---
 <div align="center"><small>Designed & crafted with ❤️ by Karim Shoair.</small></div><br>
+
+## 📊 Kod İstatistikleri
+
+<!-- ceran-loc:start -->
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Hariç: ceran-loc
+
+| Dosya | Kod | Yorum | Boş | Toplam |
+|---:|---:|---:|---:|---:|
+| 200 | **31.173** | 3.657 | 6.810 | 41.640 |
+
+| Uzantı | Kod | Yorum | Boş | Dosya | Pay |
+|---|---:|---:|---:|---:|---:|
+| `.py` | 16.739 | 3.523 | 3.393 | 103 | %53 |
+| `.md` | 13.108 | 50 | 3.246 | 64 | %42 |
+| `.yml` | 580 | 10 | 68 | 11 | %1 |
+| `.toml` | 334 | 16 | 34 | 3 | %1 |
+| `.dockerignore` | 77 | 17 | 16 | 1 | %0 |
+| `.gitignore` | 77 | 17 | 16 | 1 | %0 |
+| `.json` | 50 | 0 | 0 | 1 | %0 |
+| `.txt` | 38 | 0 | 6 | 3 | %0 |
+| `.yaml` | 34 | 5 | 2 | 2 | %0 |
+| `.ini` | 26 | 7 | 3 | 2 | %0 |
+| _diğer (8)_ | 110 | 12 | 26 | 9 | %0 |
+<!-- ceran-loc:end -->
