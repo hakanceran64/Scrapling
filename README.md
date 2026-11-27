@@ -560,17 +560,17 @@ This project includes code adapted from:
 ## 📊 Kod İstatistikleri
 
 <!-- ceran-loc:start -->
-> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-11-27
 > Hariç: ceran-loc
 
 | Dosya | Kod | Yorum | Boş | Toplam |
 |---:|---:|---:|---:|---:|
-| 200 | **31.173** | 3.657 | 6.810 | 41.640 |
+| 200 | **31.192** | 3.659 | 6.814 | 41.665 |
 
 | Uzantı | Kod | Yorum | Boş | Dosya | Pay |
 |---|---:|---:|---:|---:|---:|
 | `.py` | 16.739 | 3.523 | 3.393 | 103 | %53 |
-| `.md` | 13.108 | 50 | 3.246 | 64 | %42 |
+| `.md` | 13.127 | 52 | 3.250 | 64 | %42 |
 | `.yml` | 580 | 10 | 68 | 11 | %1 |
 | `.toml` | 334 | 16 | 34 | 3 | %1 |
 | `.dockerignore` | 77 | 17 | 16 | 1 | %0 |
